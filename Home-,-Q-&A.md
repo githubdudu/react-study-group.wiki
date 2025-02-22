@@ -18,9 +18,9 @@
 
 **How**?
 
-My idea is to use this notion page as a start. Use this page as a forum. I will write some questions and exercises as a guidance or goal of study. You can use a place to write down answers and thoughts and learn from each other. 
+Utilizing the issue feature of the GitHub repo. I will write some questions and exercises as a guidance or goal of study. You can use a place to write down answers and thoughts and learn from each other. 
 
-Considering not all of us are at the same place, same time zone, and have different time table. Meeting online or offline is not a good option for now. 
+Considering not all of us are in the same place, same time zone, and have different time tables. Meeting online or offline is not a good option for now. 
 
 I’ll try to create questions every day. But I can’t guarantee it.  You can create some questions, too, if you like. We need more voices!
 
@@ -32,15 +32,21 @@ https://github.com/githubdudu/react-study-group/issues
 
 You must try to answer the questions and finish the exercises as much as possible if you decide to join the study group. 
 
-I will list the names of those who decide to join behind each day's tasks.
+I will list the names of those who decide to join behind each day's tasks as a way of pushing and soft supervision.
 
 ## Where should I answer the questions and exercises?
+
+You should answer questions under each issue. 
+
+## How should I create an issue and ask questions?
+
+I can invite you to this repo as a collaborator. Provide your GitHub email to me.
 
 ## How about the workload?
 
 Every day until the start of the semester. There is no clear plan for the semester right now.
 
-I am considering making it a one-hour or less workload if you just want to get familiar with the ideas and concepts. 
+I am considering making it a one-hour or less workload if your goal is to get familiar with the ideas and concepts. 
 
 I will choose the exercises carefully, making most of them about a 0.5 to 1.0-hour workload. 
 
