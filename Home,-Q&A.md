@@ -38,7 +38,7 @@ This is crucial for a study group. Everyone should contribute, and we could be t
 
 ## Where should I answer the questions and exercises?
 
-You should answer questions under each issue. 
+You should answer questions under each issue. https://github.com/githubdudu/react-study-group/issues
 
 ## How should I create an issue and ask questions?
 
