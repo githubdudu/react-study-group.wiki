@@ -34,6 +34,8 @@ You must try to answer the questions and finish the exercises as much as possibl
 
 I will list the names of those who decide to join behind each day's tasks as a way of pushing and soft supervision.
 
+This is crucial for a study group. Everyone should contribute, and we could be thriving. 
+
 ## Where should I answer the questions and exercises?
 
 You should answer questions under each issue. 
